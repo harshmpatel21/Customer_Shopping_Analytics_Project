@@ -1,0 +1,22 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Excel temp/lock files
+~$*
+
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Generated outputs (can be rebuilt by running scripts)
+data/shopping.db
+data/summary_*.csv
+build_excel.py
