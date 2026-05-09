@@ -11,7 +11,7 @@ End-to-end analytics project on a 3,900-customer retail dataset. Six business an
 
 ## Power BI Dashboard
 
-![Power BI Dashboard](powerbi/dashboard_preview.png)
+![Power BI Dashboard](/PowerBi/dashboard_preview.png)
 
 *Interactive single-page executive dashboard. 7 KPI cards · 5 visuals · 3 slicers (Gender, Season, Subscription Status). Cross-filtering enabled — clicking any visual filters the entire page.*
 
@@ -132,8 +132,3 @@ The Excel and Power BI files are ready to open directly — no setup required.
 - **Power BI:** Power Query transformations, DAX measures, calculated columns, slicers, cross-filtering, executive dashboard design
 - **Analytical thinking:** translating six business questions into specific cuts of data; honest framing of what the dataset can and can't answer; reconciling numbers across four independent tools
 
----
-
-## Limitations & Honest Framing
-
-This project was built as a portfolio demonstration on a public dataset. The "insights" are descriptive of this snapshot — they aren't claims about real-world retail behavior. A production version would benefit from: actual order-level data with timestamps, customer cohort tracking over time, and a control group for things like discount and subscription effects.
